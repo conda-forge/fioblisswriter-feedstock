@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.6.0"
+  version: "0.7.0"
 
 package:
   name: fioblisswriter
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/nexdatas/fioblisswriter/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 1413eb251091e5d8a9eafff90dc53226988a4b06c03a460e2aa15f74276d88eb
+  sha256: 483f188c0d52126aa75aaefda9a1a11c1f5142f5cc1368529d40b0d9b514cff1
 
 build:
   noarch: python
